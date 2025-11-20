@@ -1,0 +1,15 @@
+#Inheritance
+class Vehicle:
+    def __init__(self, name, max_speed, mileage ):
+        
+        self.name = name
+        self.max_speed = max_speed
+        self.mileage = mileage
+
+class Bus(Vehicle):
+    pass
+
+School_Bus = Bus("Angad the best", 1000, 100)
+print("Vehicle Name:", School_Bus.name)
+print("Vehicle Max Speed:", School_Bus.max_speed)
+print("Vehicle Mileage:", School_Bus.mileage)
